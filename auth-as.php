@@ -2,10 +2,10 @@
 defined( 'ABSPATH' ) or exit;
 /*
 Plugin Name: Auth.AS Two-Factor Authentication
-Plugin URI: http://gruz0.ru/
+Plugin URI: https://github.com/gruz0/auth-as-wordpress
 Description: Two-Factor Authentication Plugin for WordPress
-Author: Alexander Gruzov
-Author URI: http://gruz0.ru/
+Author: Alex Kadyrov
+Author URI: https://alexkadyrov.com
 Text Domain: auth-as
 Version: 0.1
 License: GPL2

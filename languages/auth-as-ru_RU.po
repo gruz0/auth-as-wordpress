@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: Auth.AS Two-Factor Authentication Plugin\n"
 "POT-Creation-Date: 2016-02-17 16:07+0500\n"
 "PO-Revision-Date: 2016-02-17 16:08+0500\n"
-"Last-Translator: Alexander Gruzov <gruz0.mail@gmail.com>\n"
-"Language-Team: Alexander Gruzov <gruz0.mail@gmail.com>\n"
+"Last-Translator: Alex Kadyrov\n"
+"Language-Team: Alex Kadyrov <https://alexkadyrov.com>\n"
 "Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -74,8 +74,11 @@ msgid "Auth.AS Two-Factor Authentication"
 msgstr "Двухфакторная аутентификация от auth.as"
 
 #. Plugin URI of the plugin/theme
+msgid "https://github.com/gruz0/auth-as-wordpress"
+msgstr ""
+
 #. Author URI of the plugin/theme
-msgid "http://gruz0.ru/"
+msgid "https://alexkadyrov.com"
 msgstr ""
 
 #. Description of the plugin/theme
@@ -83,8 +86,8 @@ msgid "Two-Factor Authentication Plugin for WordPress"
 msgstr "Плагин двухфакторной аутентификации для WordPress"
 
 #. Author of the plugin/theme
-msgid "Alexander Gruzov"
-msgstr "Александр Грузов"
+msgid "Alex Kadyrov"
+msgstr "Александр Кадыров"
 
 #~ msgid "Two-Factor Authentication via auth.as"
 #~ msgstr "Двухфакторная аутентификация сервиса auth.as"
